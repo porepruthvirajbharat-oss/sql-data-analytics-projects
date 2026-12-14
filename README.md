@@ -61,3 +61,82 @@ Version 1.0 - Initial implementation completed.
 Prithviraj Pore
 
 https://github.com/porepruthvirajbharat-oss
+
+## Project 2: SQL Financial Expense & Budget Analysis
+
+### Overview
+A SQL-based financial analytics project that evaluates departmental budgets, actual expenditure, spending trends, and budget variances using synthetic financial data.
+
+### Technologies Used
+- SQL
+- SQLite
+- Common Table Expressions (CTEs)
+- SQL JOIN operations
+- Aggregate functions
+- GitHub Codespaces
+
+### Features
+- Creates departmental budget and expense tables
+- Records financial transactions
+- Calculates total departmental budgets
+- Analyzes actual expenditure
+- Compares budgeted versus actual expenses
+- Calculates budget utilization percentages
+- Identifies departments exceeding their budgets
+- Generates monthly financial reports
+- Analyzes expenses by category
+
+### Dataset
+- Dataset Type: Synthetic
+- Departments: 5
+- Budget Records: 10
+- Expense Transactions: 16
+- Analysis Period: January–February 2026
+- Currency: INR (illustrative)
+
+### Financial Analysis Results
+   Metric & Result
+- Total Budget: ₹13,40,000
+- Total Expenses:	₹11,30,000
+- Overall Budget Difference: ₹2,10,000
+- January Expenses: ₹5,35,000
+- February Expenses: ₹5,95,000
+
+### How to Run
+Run the SQL script using SQLite:
+
+sqlite3 -header -column financial_expense_analysis.db < financial_expense_analysis.sql
+
+To verify total expenses:
+
+sqlite3 -header -column financial_expense_analysis.db "SELECT COUNT(*) AS total_transactions, SUM(expense_amount) AS total_expenses FROM expenses;"
+
+### Key SQL Concepts
+- INNER JOIN
+- LEFT JOIN
+- GROUP BY
+- SUM
+- CASE
+- COALESCE
+- NULLIF
+- Common Table Expressions (CTEs)
+- Date functions
+
+### Business Applications
+- Financial Planning & Analysis
+- Departmental Budget Monitoring
+- Expense Management
+- Budget Variance Analysis
+- Management Reporting
+- Business Intelligence
+
+### Future Improvements
+- Budget forecasting
+- Advanced financial dashboards
+- Power BI integration
+- Automated monthly reporting
+- Departmental spending trend analysis
+- Financial KPI monitoring
+
+### Project Status
+Version 1.0 - Initial implementation completed.
