@@ -239,3 +239,114 @@ sqlite3 -header -column banking_customer_analysis.db "SELECT COUNT(*) AS total_c
 
 ### Project Status
 Version 1.0 - Initial implementation completed.
+
+---
+
+## Project 4: SQL Retail Banking Transaction Analysis
+
+### Overview
+
+A SQL-based banking analytics project that evaluates synthetic retail banking transactions, customer activity, deposits, withdrawals, and account-level cash flows.
+
+The project demonstrates advanced SQL analysis using window functions, transaction ranking, and financial reporting.
+
+### Technologies Used
+
+- SQL
+- SQLite
+- Relational Database Design
+- SQL JOIN Operations
+- Common Table Expressions
+- Window Functions
+- GitHub Codespaces
+
+### Database Structure
+
+The project contains three related tables:
+
+- Retail Customers
+- Retail Accounts
+- Retail Transactions
+
+### Features
+
+- Analyzes deposits and withdrawals
+- Calculates monthly transaction volumes
+- Identifies high-value transactions
+- Evaluates customer transaction activity
+- Calculates account-level net cash flows
+- Generates running transaction totals
+- Compares transactions using LAG()
+- Ranks transactions using ROW_NUMBER()
+- Generates rule-based transaction flags
+
+### Dataset
+
+- Dataset Type: Synthetic
+- Customers: 6
+- Accounts: 6
+- Transactions: 18
+- Currency: INR (illustrative)
+- Analysis Period: January–March 2026
+
+### Analysis Results
+
+- Total Transactions: 18
+- Total Transaction Value: ₹9,00,000
+- Monthly Transaction Analysis: Completed
+- Customer Transaction Analysis: Completed
+- High-Value Transaction Identification: Completed
+- Running Cash Flow Analysis: Completed
+
+### How to Run
+
+Run the SQL script:
+
+sqlite3 -header -column retail_banking_transaction_analysis.db < retail_banking_transaction_analysis.sql
+
+Verify the transaction count and total value:
+
+sqlite3 -header -column retail_banking_transaction_analysis.db "SELECT COUNT(*) AS total_transactions, SUM(transaction_amount) AS total_transaction_value FROM retail_transactions;"
+`*`
+
+### SQL Concepts Demonstrated
+
+- INNER JOIN
+- LEFT JOIN
+- GROUP BY*- SUM
+- COUNT
+- CASE
+- Window Functions
+- LAG()
+- ROW_NUMBER()
+- PARTITION BY
+- ORDER BY
+
+### Business Applications
+
+- Retail Banking Analytics
+- Transaction Monitoring
+- Banking Operations Reporting
+- Customer Activity Analysis
+- Cash Flow Analysis
+- Financial Data Analytics
+
+### Security Note
+
+This project uses synthetic banking data.
+
+High-value transaction flags are illustrative
+and do not establish suspicious of fraudulent activity.
+
+### Future improvements
+
+- Transaction anomaly detection
+- Customer spending behavior analysis
+- Fraud risk analytics
+- Banking dashboards
+- Power BI integration
+- Advanced financial reporting
+
+### Project Status
+
+Version*1.0 - Initial implementation completed.
