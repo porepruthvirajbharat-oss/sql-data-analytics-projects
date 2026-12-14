@@ -140,3 +140,102 @@ sqlite3 -header -column financial_expense_analysis.db "SELECT COUNT(*) AS total_
 
 ### Project Status
 Version 1.0 - Initial implementation completed.
+
+## Project 3: SQL Banking Customer Database Analysis
+
+### Overview
+A SQL-based banking analytics project that analyzes synthetic customer, account, and transaction data.
+
+The project demonstrates relational database design, customer segmentation, account analysis, and financial transaction reporting.
+
+### Technologies Used
+- SQL
+- SQLite
+- Relational Database Design
+- SQL JOIN Operations
+- Aggregate Functions
+- GitHub Codespaces
+
+### Database Structure
+The project contains three related tables:
+
+- Customers: Customer profiles and segmentation
+- Accounts: Account types, balances, and status
+- Transactions: Deposits, withdrawals, and transaction dates
+
+### Features
+- Creates a relational banking database
+- Analyzes customer segments
+- Calculates account balances by account type
+- Identifies high-value customers
+- Analyzes deposits and withdrawals
+- Generates monthly transaction reports
+- Evaluates account status
+- Performs customer-level transaction analysis
+
+### Dataset
+- Dataset Type: Synthetic
+- Total Customers: 8
+- Total Accounts: 8
+- Total Transactions: 12
+- Currency: INR (illustrative)
+- Analysis Period: January–February 2026
+
+### Customer Segmentation Results
+
+### Customer Segment	Customers
+- Retail	3
+- Premium	3
+- Corporate	2
+- Total	8
+
+### Account Status Results
+- Active Accounts: 7
+- Inactive Accounts: 1
+
+### Monthly Transaction Analysis
+Month, Transaction Type &	Count	Amount (INR)
+- January 2026 - Deposit - 3 - 170,000
+- January 2026 - Withdrawal - 3 - 95,000
+- February 2026 - Deposit - 4 - 370,000
+- February 2026 - Withdrawal - 2 - 30,000
+
+### How to Run
+- Run the SQL script using SQLite:
+
+sqlite3 -header -column banking_customer_analysis.db < banking_customer_analysis.sql
+
+- To verify the total number of customers:
+
+sqlite3 -header -column banking_customer_analysis.db "SELECT COUNT(*) AS total_customers FROM customers;"
+
+### SQL Concepts Demonstrated
+- PRIMARY KEY
+- FOREIGN KEY
+- INNER JOIN
+- LEFT JOIN
+- GROUP BY
+- ORDER BY
+- CASE
+- SUM
+- COUNT
+- Date Functions
+
+### Business Applications
+- Banking Customer Analytics
+- Customer Segmentation
+- Account Portfolio Analysis
+- Banking Transaction Reporting
+- Financial Services Analytics
+- Business Intelligence
+
+### Future Improvements
+- Customer profitability analysis
+- Credit card transaction analytics
+- Customer retention analysis
+- Banking risk analysis
+- Advanced SQL window functions
+- Power BI dashboard integration
+
+### Project Status
+Version 1.0 - Initial implementation completed.
