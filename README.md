@@ -245,13 +245,11 @@ Version 1.0 - Initial implementation completed.
 ## Project 4: SQL Retail Banking Transaction Analysis
 
 ### Overview
-
 A SQL-based banking analytics project that evaluates synthetic retail banking transactions, customer activity, deposits, withdrawals, and account-level cash flows.
 
 The project demonstrates advanced SQL analysis using window functions, transaction ranking, and financial reporting.
 
 ### Technologies Used
-
 - SQL
 - SQLite
 - Relational Database Design
@@ -261,7 +259,6 @@ The project demonstrates advanced SQL analysis using window functions, transacti
 - GitHub Codespaces
 
 ### Database Structure
-
 The project contains three related tables:
 
 - Retail Customers
@@ -269,7 +266,6 @@ The project contains three related tables:
 - Retail Transactions
 
 ### Features
-
 - Analyzes deposits and withdrawals
 - Calculates monthly transaction volumes
 - Identifies high-value transactions
@@ -281,7 +277,6 @@ The project contains three related tables:
 - Generates rule-based transaction flags
 
 ### Dataset
-
 - Dataset Type: Synthetic
 - Customers: 6
 - Accounts: 6
@@ -290,7 +285,6 @@ The project contains three related tables:
 - Analysis Period: January–March 2026
 
 ### Analysis Results
-
 - Total Transactions: 18
 - Total Transaction Value: ₹9,00,000
 - Monthly Transaction Analysis: Completed
@@ -299,7 +293,6 @@ The project contains three related tables:
 - Running Cash Flow Analysis: Completed
 
 ### How to Run
-
 Run the SQL script:
 
 sqlite3 -header -column retail_banking_transaction_analysis.db < retail_banking_transaction_analysis.sql
@@ -310,10 +303,9 @@ sqlite3 -header -column retail_banking_transaction_analysis.db "SELECT COUNT(*) 
 `*`
 
 ### SQL Concepts Demonstrated
-
 - INNER JOIN
 - LEFT JOIN
-- GROUP BY*- SUM
+- GROUP BY - SUM
 - COUNT
 - CASE
 - Window Functions
@@ -323,7 +315,6 @@ sqlite3 -header -column retail_banking_transaction_analysis.db "SELECT COUNT(*) 
 - ORDER BY
 
 ### Business Applications
-
 - Retail Banking Analytics
 - Transaction Monitoring
 - Banking Operations Reporting
@@ -332,14 +323,12 @@ sqlite3 -header -column retail_banking_transaction_analysis.db "SELECT COUNT(*) 
 - Financial Data Analytics
 
 ### Security Note
-
 This project uses synthetic banking data.
 
 High-value transaction flags are illustrative
 and do not establish suspicious of fraudulent activity.
 
 ### Future improvements
-
 - Transaction anomaly detection
 - Customer spending behavior analysis
 - Fraud risk analytics
@@ -348,7 +337,6 @@ and do not establish suspicious of fraudulent activity.
 - Advanced financial reporting
 
 ### Project Status
-
 Version*1.0 - Initial implementation completed.
 
 ---
@@ -356,13 +344,11 @@ Version*1.0 - Initial implementation completed.
 ## Project 5: SQL Employee Payroll & Salary Analysis
 
 ### Overview
-
 A SQL-based payroll analytics project that evaluates synthetic employee salary records, allowances, deductions, departmental payroll costs, and salary distributions.
 
 The project demonstrates relational database design, financial calculations, SQL joins, and window functions.
 
 ### Technologies Used
-
 - SQL
 - SQLite
 - Relational Database Design
@@ -372,14 +358,12 @@ The project demonstrates relational database design, financial calculations, SQL
 - GitHub Codespaces
 
 ### Database Structure
-
 The project contains three related tables:
 - Payroll Departments
 - Payroll Employees
 - Payroll Records
 
 ### Features
-
 - Calculates gross and net salaries
 - Analyzes departmental payroll expenses
 - Evaluates monthly payroll costs
@@ -389,7 +373,6 @@ The project contains three related tables:
 - Generates payroll management reports
 
 ### Dataset
-
 - Dataset Type: Synthetic
 - Departments: 5
 - Employees: 8
@@ -398,7 +381,6 @@ The project contains three related tables:
 - Currency: INR (illustrative)
 
 ### Payroll Analysis Results
-
 | Metric | Result |
 |---|---:|
 | Total Basic Salary | INR 11,36,000 |
@@ -408,7 +390,6 @@ The project contains three related tables:
 | Total Net Payroll | INR 12,73,000 |
 
 ### How to Run
-
 Run the SQL script:
 
 sqlite3 -header -column employee_payroll_analysis.db < employee_payroll_analysis.sql
@@ -418,7 +399,6 @@ Verify payroll records and total net salary:
 sqlite3 -header -column employee_payroll_analysis.db "SELECT COUNT(*) AS payroll_records, SUM(basic_salary + allowances - deductions) AS total_net_payroll FROM payroll_records;"
 
 ### SQL Concepts Demonstrated
-
 - PRIMARY KEY
 - FOREIGN KEY
 - INNER JOIN
@@ -430,7 +410,6 @@ sqlite3 -header -column employee_payroll_analysis.db "SELECT COUNT(*) AS payroll
 - ORDER BY
 
 ### Business Applications
-
 - Payroll Analytics
 - Financial Rep*rting
 - Departmental Cost Analysis - HR Analytics
@@ -438,7 +417,6 @@ sqlite3 -header -column employee_payroll_analysis.db "SELECT COUNT(*) AS payroll
 - Business Intelligence
 
 ### Future Improvements
-
 - Payroll variance analysis
 - Salary trend forecasting
 - Payroll dashboards
@@ -447,5 +425,105 @@ sqlite3 -header -column employee_payroll_analysis.db "SELECT COUNT(*) AS payroll
 - Automated payroll reporting
 
 ### Project Status
+Version 1.0 - Initial implementation completed.
 
+---
+
+## Project 6: SQL Credit Card Transaction Analysis
+
+### Overview
+A SQL-based banking analytics project that evaluates synthetic credit card transactions, customer spending patterns, merchant categories, credit utilization, and portfolio performance.
+
+The project demonstrates relational database design, financial analytics, transaction monitoring, and advanced SQL window functions.
+
+### Technologies Used
+- SQL
+- SQLite
+- Relational Database Design
+- SQL JOIN Operations
+- Common Table Expressions (CTEs)
+- Window Functions
+- GitHub Codespaces
+
+### Database Structure
+The project contains three related tables:
+- Credit Card Customers
+- Credit Cards
+- Credit Card Transactions
+
+### Features
+- Analyzes approved and declined transactions
+- Evaluates monthly credit card spending
+- Analyzes merchant category expenditure
+- Calculates customer credit utilization
+- Identifies high-value transactions
+- Generates customer spending reports
+- Classifies credit utilization levels
+- Ranks monthly customer spending
+- Compares previous transactions using LAG()
+- Generates credit card portfolio summaries
+
+### Dataset
+- Dataset Type: Synthetic
+- Customers: 6
+- Credit Cards: 6
+- Transactions: 18
+- Approved Transactions: 17
+- Declined Transactions: 1
+- Currency: INR (illustrative)
+- Analysis Period: January–March 2026
+
+### Analysis Results
+| Metric | Result |
+|---|---:|
+| Total Credit Cards | 6 |
+| Total Transactions | 18 |
+| Approved Transactions | 17 |
+| Declined Transactions | 1 |
+| Total Credit Limit | INR 18,80,000 |
+| Total Outstanding Balance | INR 10,15,000 |
+| Portfolio Credit Utilization | 53.99% |
+
+### How to Run
+Execute the SQL script:
+
+sqlite3 -header -column credit_card_transaction_analysis.db < credit_card_transaction_analysis.sql
+
+Verify transaction counts:
+
+sqlite3 -header -column credit_card_transaction_analysis.db "SELECT COUNT(*) AS total_transactions, SUM(CASE THEN transaction_status = 'Approved* THEN 1 ELSE 0 END) AS approved_transactions FROM cc_transactions;"
+
+### SQL Concepts Demonstrated
+- PRIMARY KEY
+- FOREIGN KEY
+- INNER JOIN
+- LEFT JOIN
+- GROUP BY
+- SUM
+- COUNT
+- CASE
+- COALESCE
+- CTEs
+- TENSE_RANK()
+- LAG()
+- PARTITION BY
+
+### Business Applications
+- Credit Card Portfolio Analytics
+- Banking Transaction Analysis
+- Customer Spending Analysis - Credit Utilization Monitoring
+- financial Risk Reporting
+- Business Intelligence
+
+### Security Note
+This project uses synthetic banking data. Credit utilization classifications and high-value transaction indicators are illustrative and do not establish actual credit risk or fraudulent activity.
+
+### Future Improvements
+- Credit card fraud analytics
+- Customer spending segmentation
+- Credit risk indicators - Power BI dashboards
+- Advanced transaction monitoring
+- Financial portfolio reporting
+
+### Project Status
 Version 1.0 - Initial implementation completed.
