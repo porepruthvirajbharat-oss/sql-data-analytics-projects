@@ -350,3 +350,102 @@ and do not establish suspicious of fraudulent activity.
 ### Project Status
 
 Version*1.0 - Initial implementation completed.
+
+---
+
+## Project 5: SQL Employee Payroll & Salary Analysis
+
+### Overview
+
+A SQL-based payroll analytics project that evaluates synthetic employee salary records, allowances, deductions, departmental payroll costs, and salary distributions.
+
+The project demonstrates relational database design, financial calculations, SQL joins, and window functions.
+
+### Technologies Used
+
+- SQL
+- SQLite
+- Relational Database Design
+- SQL JOIN Operations
+- Aggregate Functions
+- Window Functions
+- GitHub Codespaces
+
+### Database Structure
+
+The project contains three related tables:
+- Payroll Departments
+- Payroll Employees
+- Payroll Records
+
+### Features
+
+- Calculates gross and net salaries
+- Analyzes departmental payroll expenses
+- Evaluates monthly payroll costs
+- Calculates average salary by department
+- Ranks salaries using DENSE_RANK()
+- Analyzes payroll costs by designation
+- Generates payroll management reports
+
+### Dataset
+
+- Dataset Type: Synthetic
+- Departments: 5
+- Employees: 8
+- Payroll Records: 16
+- Analysis Period: January–February 2026
+- Currency: INR (illustrative)
+
+### Payroll Analysis Results
+
+| Metric | Result |
+|---|---:|
+| Total Basic Salary | INR 11,36,000 |
+| Total Allowances | INR 2,54,000 |
+| Total Deductions | INR 1,17,000 |
+| Total Gross Salary | INR 13,90,000 |
+| Total Net Payroll | INR 12,73,000 |
+
+### How to Run
+
+Run the SQL script:
+
+sqlite3 -header -column employee_payroll_analysis.db < employee_payroll_analysis.sql
+
+Verify payroll records and total net salary:
+
+sqlite3 -header -column employee_payroll_analysis.db "SELECT COUNT(*) AS payroll_records, SUM(basic_salary + allowances - deductions) AS total_net_payroll FROM payroll_records;"
+
+### SQL Concepts Demonstrated
+
+- PRIMARY KEY
+- FOREIGN KEY
+- INNER JOIN
+- GROUP BY
+- SUM
+- AVG
+- ROUND - DENSE_RANK()
+- PARTITION BY
+- ORDER BY
+
+### Business Applications
+
+- Payroll Analytics
+- Financial Rep*rting
+- Departmental Cost Analysis - HR Analytics
+- Workforce Cost Management
+- Business Intelligence
+
+### Future Improvements
+
+- Payroll variance analysis
+- Salary trend forecasting
+- Payroll dashboards
+- Power BI integration
+- Advanced workforce analytics
+- Automated payroll reporting
+
+### Project Status
+
+Version 1.0 - Initial implementation completed.

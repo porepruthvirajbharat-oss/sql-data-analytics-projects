@@ -183,3 +183,4 @@ SELECT
     SUM(basic_salary + allowances - deductions)
         AS total_net_salary
 FROM payroll_records;
+
