@@ -718,3 +718,118 @@ This project uses synthetic banking financial data. The profitability calculatio
 ### Project Status
 
 Version 1.0 - Initial implementation completed.
+
+---
+
+## Project 9: SQL Customer Account Balance Analysis
+
+### Overview
+
+A SQL-based banking analytics project that analyzes synthetic customer account balances, deposits, withdrawals, and financial transaction activity.
+
+The project demonstrates account balance calculations, running balances, cash flow analysis, reconciliation, and advanced SQL window functions.
+
+### Technologies Used
+
+- SQL
+- SQLite
+- Relational Database Design
+- SQL JOIN Operations
+- Common Table Expressions (CTEs)
+- Window Functions
+- GitHub Codespaces
+
+### Database Structure
+
+The project contains three related tables:
+
+- Balance Customers
+- Balance Accounts
+- Balance Transactions
+
+### Features
+
+- Calculates opening and closing account balances
+- Analyzes deposits and withdrawals
+- Generates monthly cash flow reports
+- Calculates running account balances
+- Performs account balance reconciliation
+- Identifies high-balance accounts
+- Analyzes account transaction activity
+- Compares previous transactions using LAG()
+- Generates account portfolio summaries
+
+### Dataset
+
+- Dataset Type: Synthetic
+- Customers: 6
+- Accounts: 6
+- Transactions: 16
+- Analysis Period: January–March 2026
+- Currency: INR (illustrative)
+
+### Financial Analysis Results
+
+| Metric | Result |
+|---|---:|
+| Total Accounts | 6 |
+| Total Opening Balance | INR 18,40,000 |
+| Total Deposits | INR 6,35,000 |
+| Total Withdrawals | INR 2,42,000 |
+| Net Cash Flow | INR 3,93,000 |
+| Total Closing Balance | INR 22,33,000 |
+| Average Closing Balance | INR 3,72,166.67 |
+
+### How to Run
+
+Execute the SQL script:
+
+sqlite3 -header -column customer_account_balance_analysis.db < customer_account_balance_analysis.sql
+
+Verify the account balances:
+
+sqlite3 -header -column customer_account_balance_analysis.db "SELECT COUNT(*) AS total_accounts, SUM(opening_balance) AS total_opening_balance FROM balance_accounts;"
+
+### SQL Concepts Demonstrated
+- PRIMARY KEY
+- FOREIGN KEY
+- INNER JOIN
+- LEFT JOIN
+- GROUP BY
+- SUM - AVG
+- ROUND
+- CASE
+- COALESCE
+- TTEs
+- LAG()
+- PARTITION BY
+- Window Functions
+
+### Business Applications
+
+- Banking Account Analytics
+- Account Balance Reconciliation
+- Cash Flow Analysis
+- Customer Account Monitoring
+- Banking Operations Resorting
+- Financial Data Analytics
+- Business Intelligence
+
+### Security Note
+
+This project uses synthetic banking data for educational purposes.
+
+Account balances are calculated using opening balances and recorded transactions. The model does not include interest, fees, or other banking adjustments.
+
+### Future Improvements
+
+- Automated account reconciliation
+- Daily balance reporting
+- Account overdraft analysis
+- Customer balance segmentation
+- Power BI dashboards
+- Advanced banking analytics
+
+### Project Status
+
+Version 1.0 - Initial implementation completed.
