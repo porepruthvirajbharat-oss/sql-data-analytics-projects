@@ -955,3 +955,120 @@ This project uses synthetic banking data for educational purposes. Net cash flow
 ### Project Status
 
 Version 1.0 - Initial implementation completed.
+
+---
+
+## Project 11: SQL Banking Fraud Transaction Detection
+
+### Overview
+
+A SQL-based banking transaction monitoring project that identifies unusual transaction patterns using rule-based detection techniques.
+
+The project analyzes synthetic banking transactions to generate alerts for potentially unusual financial activity.
+
+### Technologies Used
+
+- SQL
+- SQLite
+- Relational Database Design
+- SQL JOIN Operations
+- Common Table Expressions (CTEs)
+- Window Functions
+- GitHub Codespaces
+
+### Database Structure
+
+The project contains three related tables:
+
+- Fraud Customers
+- Fraud Accounts
+- Fraud Transactions
+
+### Features
+
+- Identifies high-value transactions
+- Detects frequent daily transactions
+- Analyzes rapid transaction activity
+- Identifies transactions outside customers' home cities
+- Detects repeated failed transactions
+- Generates customer-level transaction indicators
+- Creates rule-based transaction review flags
+- Produces transaction monitoring reports
+
+### Dataset
+
+- Dataset Type: Synthetic
+- Customers: 6
+- Accounts: 6
+- Transactions: 24
+- Analysis Period: January–March 2026
+- Currency: INR (illustrative)
+
+### Analysis Results
+
+| Metric | Result |
+|---|---:|
+| Total Transactions | 24 |
+| Successful Transactions | 21 |
+| Failed Transactions | 3 |
+| High-Value Transactions | 7 |
+| Account with Repeated Failures | 103 |
+| Failed Transactions for Account 103 | 3 |
+
+### How to Run
+
+Execute the SQL script:
+
+sqlite3 -header -column banking_fraud_detection.db < banking_fraud_detection.sql
+
+Verify failed transactions:
+
+sqlite3 -header -column banking_fraud_detection.db "SELECT account_id, COUNT(*) AS failed_transactions FROM fraud_transactions WHERE transaction_status = 'Failed' GROUP BY account_id HAVING COUNT(*) >= 3;"
+
+### SQL Concepts Demonstrated
+
+- PRIMARY KEY
+- FOREIGN KEY
+- INNER JOIN
+- LEFT JOIN
+- GROUP BY
+- HAVING
+- CASE
+- COUNT
+- SUM
+- CTEs
+- LAG()
+- Date and Time Functions
+- Window Functions
+
+### Business Applications
+
+- Banking Fraud Analytics
+- Transaction Monitoring
+- Financial Risk Analysis
+- Banking Operations
+- Financial Crime Investigation Support
+- Security Analytics
+- Business Intelligence
+
+### Security Note
+
+This project uses synthetic banking data for educational purposes.
+
+Transaction alerts are indicators requiring further investigation and do not establish actual fraudulent activity.
+
+The transaction thresholds are illustrative and are not official regulatory requirements.
+
+### Future Improvements
+
+- Advanced anomaly detection
+- Customer transaction behavior profiling
+- Automated risk scoring
+- Power BI fraud monitoring dashboard
+- Python integration
+- Real-time transaction monitoring
+- Financial crime analytics reporting
+
+### Project Status
+
+Version 1.0 - Initial implementation completed.
