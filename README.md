@@ -599,3 +599,122 @@ sqlite3 -header -column loan_portfolio_analysis.db "SELECT COUNT(*) AS total_loa
 ### Project Status
 
 Version 1.0 - Initial implementation completed.
+
+---
+
+## Project 8: SQL Banking Revenue & Profitability Analysis
+
+### Overview
+
+A SQL-based financial analytics project that evaluates synthetic banking revenue, interest expenses, operating costs, and profitability across multiple branches and banking products.
+
+The project demonstrates financial performance reporting, relational database analysis, and advanced SQL window functions.
+
+### Technologies Used
+
+- SQL
+- SQLite
+- Relational Database Design
+- SQL JOIN Operations
+- Common Table Expressions (CTEs)
+- Window Functions
+- GitHub Codespaces
+
+### Database Structure
+
+The project contains three related tables:
+
+- Bank Branches
+- Banking Products
+- Banking Financials
+
+### Features
+
+- Calculates total banking revenue and costs
+- Analyzes net profitability
+- Evaluates monthly financial performance
+- Compares branch-wise profitability
+- Analyzes product-wise profitability
+- Calculates net interest income
+- Calculates cost-to-income ratios
+- Evaluates profit margins
+- Measures monthly profit growth
+- Ranks branches by profitability
+
+### Dataset
+
+- Dataset Type: Synthetic
+- Bank Branches: 4
+- Banking Products: 5
+- Financial Records: 24
+- Analysis Period: January–March 2026
+- Currency: INR (illustrative)
+
+### Financial Analysis Results
+
+| Metric | Result |
+|---|---:|
+| Total Revenue | INR 43,97,000 |
+| Total Costs | INR 20,19,000 |
+| Net Profit | INR 23,78,000 |
+| Financial Records | 24 |
+| Bank Branches | 4 |
+
+### Branch-Wise Profitability
+
+| Branch | Net Profit (INR) |
+|---|---:|
+| Mumbai Central | 10,14,000 |
+| Bengaluru Central | 7,39,000 |
+| Pune City | 4,29,000 |
+| Ahmedabad Main | 1,96,000 |
+
+### How to Run
+
+Run the SQL script:
+
+sqlite3 -header -column banking_profitability_analysis.db < banking_profitability_analysis.sql
+
+Verify financial results:
+
+sqlite3 -header -column banking_profitability_analysis.db "SELECT COUNT(*) AS records, SUM(interest_income + fee_income) AS revenue, SUM(interest_expense + operating_expense) AS costs, SUM(interest_income + fee_income - interest_expense - operating_expense) AS profit FROM banking_financials;"
+
+### SQL Concepts Demonstrated
+
+- PRIMARY KEY
+- FOREIGN KEY
+- INNER JOIN
+- GROUP BY
+- SUM
+- ROUND
+- NULLIF
+- CTEs
+- LAG()
+- DENSE_RANK()
+- PARTITION BY
+
+### Business Applications
+
+- Banking Financial Analysis
+- Revenue & Profitability Reporting
+- Branch Performance Analysis
+- Financial Planning & Analysis
+- Banking Product Analytics
+- Business Intelligence
+
+### Security Note
+
+This project uses synthetic banking financial data. The profitability calculations are simplified for educational purposes and do not represent audited banking financial statements.
+
+### Future Improvements
+
+- Banking profitability dashboards
+- Power BI integration
+- Financial forecasting
+- Product profitability modeling
+- Advanced banking KPI analysis
+- Automated financial reporting
+
+### Project Status
+
+Version 1.0 - Initial implementation completed.
