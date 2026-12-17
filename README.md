@@ -527,3 +527,75 @@ This project uses synthetic banking data. Credit utilization classifications and
 
 ### Project Status
 Version 1.0 - Initial implementation completed.
+
+---
+
+## Project 7: SQL Loan Portfolio & Credit Risk Analysis
+
+### Overview
+
+A SQL-based banking analytics project designed to analyze synthetic loan portfolios, outstanding balances, repayment performance, and credit risk indicators.
+
+### Technologies Used
+
+- SQL
+- SQLite
+- Relational Database Design
+- SQL JOIN Operations
+- Common Table Expressions (CTEs)
+- Window Functions
+- GitHub Codespaces
+
+### Features
+
+- Analyzes loan portfolio balances
+- Calculates total loan disbursements
+- Tracks outstanding loan amounts
+- Evaluates repayment activity
+- Identifies overdue installments
+- Analyzes loan delinquency
+- Generates credit risk indicators
+- Produces loan portfolio reports
+
+### Dataset
+
+- Dataset Type: Synthetic
+- Total Loans: 6
+- Currency: INR (illustrative)
+
+### Verified Analysis Results
+
+| Metric | Result |
+|---|---:|
+| Total Loans | 6 |
+| Total Disbursement | INR 1,11,00,000 |
+| Total Outstanding | INR 97,00,000 |
+
+### How to Run
+
+sqlite3 -header -column loan_portfolio_analysis.db < loan_portfolio_analysis.sql
+
+### Verify Loan Portfolio
+
+sqlite3 -header -column loan_portfolio_analysis.db "SELECT COUNT(*) AS total_loans, SUM(original_amo*nt) AS total_disbursed, SUM(outsta*ding_balance) AS total_outstanding*FROM loans;"
+
+### Business Applications
+
+- Credit Risk Analysis
+- Loan Portfolio Monitoring
+- Banking Financial Analytics
+- Delinquency Reporting
+- Credit Exposure Analysis
+- Risk Management Reporting
+
+### Future Improvements
+
+- Loan default probability analysis
+- Credit risk dashboards
+- Repayment forecasting
+- Power BI integration
+- Advanced delinquency analytics
+
+### Project Status
+
+Version 1.0 - Initial implementation completed.
