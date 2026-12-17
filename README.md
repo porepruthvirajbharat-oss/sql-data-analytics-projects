@@ -833,3 +833,125 @@ Account balances are calculated using opening balances and recorded transactions
 ### Project Status
 
 Version 1.0 - Initial implementation completed.
+
+---
+
+## Project 10: SQL Banking Deposits & Withdrawals Analysis
+
+### Overview
+
+A SQL-based banking analytics project that analyzes synthetic customer deposits, withdrawals, cash flows, and branch-level transaction activity.
+
+The project demonstrates financial transaction analysis, banking operations reporting, customer activity analysis, and advanced SQL window functions.
+
+### Technologies Used
+
+- SQL
+- SQLite
+- Relational Database Design
+- SQL JOIN Operations
+- Common Table Expressions (CTEs)
+- Window Functions
+- GitHub Codespaces
+
+### Database Structure
+
+The project contains four related tables:
+
+- Deposit Branches
+- Deposit Customers
+- Deposit Accounts
+- Deposit Transactions
+
+### Features
+
+- Analyzes customer deposits and withdrawals
+- Calculates monthly banking cash flows
+- Evaluates branch-wise transaction performance
+- Identifies high-value withdrawals
+- Calculates deposit-to-withdrawal ratios
+- Analyzes daily banking activity
+- Measures monthly deposit growth
+- Ranks branches by net cash flow
+- Generates banking transaction reports
+
+### Dataset
+
+- Dataset Type: Synthetic
+- Branches: 4
+- Customers: 8
+- Accounts: 8
+- Transactions: 24
+- Analysis Period: January–March 2026
+- Currency: INR (illustrative)
+
+### Financial Analysis Results
+
+| Metric | Result |
+|---|---:|
+| Total Transactions | 24 |
+| Total Deposits | INR 10,10,000 |
+| Total Withdrawals | INR 3,05,000 |
+| Net Cash Flow | INR 7,05,000 |
+
+### Branch-Wise Net Cash Flow
+
+| Branch | Net Cash Flow (INR) |
+|---|---:|
+| Bengaluru Central | 3,07,000 |
+| Mumbai Central | 2,10,000 |
+| Pune City | 95,000 |
+| Ahmedabad Main | 93,000 |
+
+### How to Run
+
+Execute the SQL script:
+
+sqlite3 -header -column banking_deposits_withdrawals_analysis.db < banking_deposits_withdrawals_analysis.sql
+
+Verify transaction totals:
+
+sqlite3 -header -column banking_deposits_withdrawals_analysis.db "SELECT COUNT(*) AS total_transactions, SUM(CASE THEN transaction_type = 'Deposit' THEN transaction_amount ELSE 0 END) IS total_deposits, SUM(CASE WHEN transaction_type = 'Withdrawal' THEN transaction_amount_ELSE 0 END) AS total_withdrawals FROM deposit_transactions;"*```
+
+### SQL Concepts Demonstrated
+
+- PRIMARY KEY
+- FOREIGN KEY
+- INNER JOIN
+- LEFT JOIN
+- GROUP BY
+- SUM
+- COUNT
+- CASE
+- NULLIF
+- CTEs
+- *AG()
+- DENSE_RANK()
+- PARTITION BY*
+
+### Business Applications
+
+- Retail Banking Analytics
+- Deposit & Withdrawal Monitoring
+- Branch Performance Analysis
+- Banking Cash Flow Reporting
+- Customer Transaction Analysis
+- Financial Data Analytics
+- Business Intelligence
+
+### Security Note
+
+This project uses synthetic banking data for educational purposes. Net cash flow is calculated from the sample transactions and does not represent a complete banking liquidity assessment.
+
+### Future Improvements
+
+- Automated deposit trend reporting
+- Banking liquidity dashboards
+- Customer transaction segmentation
+- Deposit forecasting
+- Power BI integration
+- Advanced banking analytics
+
+### Project Status
+
+Version 1.0 - Initial implementation completed.
