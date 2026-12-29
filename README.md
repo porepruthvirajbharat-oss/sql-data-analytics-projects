@@ -1578,3 +1578,114 @@ The KYC rules, risk categories, format validation checks, and data completeness 
 ### Project Status
 
 Version 1.0 - Initial implementation completed.
+
+---
+
+## Project 15: SQL Operational Risk & Incident Analysis
+
+### Project Overview
+
+This project demonstrates the application of SQL for operational risk management, incident monitoring, risk reporting, and internal control analysis within an enterprise environment.
+
+The project simulates an operational risk management system using SQLite and demonstrates how structured data can support risk identification, incident tracking, financial impact analysis, and management decision-making.
+
+### Technologies Used
+
+- SQL
+- SQLite
+- Git
+- GitHub
+- Visual Studio Code
+- GitHub Codespaces
+
+### Project Objectives
+
+- Analyze operational risk incidents.
+- Monitor incident severity and resolution status.
+- Identify unresolved operational risk incidents.
+- Analyze financial losses associated with incidents.
+- Monitor incident resolution timelines.
+- Evaluate Service Level Agreement (SLA) breaches.
+- Support internal control monitoring.
+- Track remediation and corrective actions.
+- Generate management-level risk reports.
+- Validate database integrity.
+
+### Key Business Applications
+
+- Operational Risk Management
+- Enterprise Risk Management (ERM)
+- Banking and Financial Services
+- Cybersecurity Risk Management
+- IT Incident Management
+- Governance, Risk and Compliance (GRC)
+- Internal Control Monitoring
+- Regulatory Compliance
+- Risk and Compliance Reporting
+- Business Process Improvement
+
+### File Included
+
+- `operational_risk_incident_analysis.sql`
+
+### How to Run
+
+Execute the SQL script using SQLite:
+
+```bash
+sqlite3 -bail -header -column operational_risk_incident_analysis.db < operational_risk_incident_analysis.sql
+```
+
+Verify incident status:
+
+```bash
+sqlite3 -header -column operational_risk_incident_analysis.db "SELECT incident_status, COUNT(*) AS total_incidents FROM risk_incidents GROUP BY incident_status;"
+```
+
+Validate database integrity:
+
+```bash
+sqlite3 -header -column operational_risk_incident_analysis.db "PRAGMA integrity_check; PRAGMA foreign_key_check;"
+```
+
+### Verified Results
+
+| Metric | Result |
+| --- | ---: |
+| Total Incidents | 24 |
+| Resolved Incidents | 21 |
+| Open Incidents | 2 |
+| In Progress Incidents | 1 |
+| Resolution Rate | 87.50% |
+| Database Integrity | Passed |
+| Foreign Key Violations | 0 |
+
+### SQL Concepts Demonstrated
+
+- Relational Database Design
+- Data Aggregation
+- GROUP BY
+- COUNT()
+- SQL Views
+- Database Integrity Validation
+- Foreign Key Validation
+- Risk Reporting
+- Incident Status Analysis
+- Management Information Reporting
+
+### Skills Demonstrated
+
+- SQL Data Analysis
+- Operational Risk Analysis
+- Incident Management
+- Risk and Compliance Analytics
+- Internal Control Monitoring
+- Financial Impact Analysis
+- SLA Monitoring
+- Data Validation
+- Management Reporting
+- Analytical Problem Solving
+
+### Project Status
+
+Version 1.0 - Initial implementation completed.
