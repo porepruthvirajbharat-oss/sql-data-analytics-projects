@@ -1380,3 +1380,201 @@ This project uses synthetic data for educational and portfolio demonstration pur
 ### Project Status
 
 Version 1.0 - Initial implementation completed.
+
+
+---
+
+## Project 14: SQL Customer KYC & Data Quality Analysis
+
+### Project Overview
+
+This project demonstrates a SQL-based Know Your Customer (KYC) and customer data quality analysis system designed to support banking operations, regulatory compliance, customer information management, and financial risk monitoring.
+
+The project uses synthetic banking customer records to identify missing information, invalid customer details, duplicate records, expired identity documents, KYC exceptions, and overdue remediation cases.
+
+### Technologies Used
+
+- SQL
+- SQLite
+- Git
+- GitHub
+- GitHub Codespaces
+- Visual Studio Code
+
+### Business Objectives
+
+- Monitor customer KYC verification status.
+- Identify missing customer information.
+- Detect invalid email addresses and mobile numbers.
+- Identify potential duplicate customer records.
+- Monitor identity document expiry.
+- Analyze customer risk categories.
+- Evaluate branch-wise KYC verification performance.
+- Calculate customer data completeness scores.
+- Generate data quality exception reports.
+- Monitor KYC remediation cases.
+- Identify overdue remediation activities.
+- Support compliance and management reporting.
+
+### Database Structure
+
+| Database Object | Object Type | Description |
+|---|---|---|
+| kyc_branches | Table | Bank branch master information |
+| kyc_customers | Table | Customer profiles and KYC records |
+| kyc_remediation | Table | KYC remediation and exception tracking |
+| kyc_data_quality_scores | View | Customer data completeness scores |
+| kyc_exceptions | View | Customer data quality and KYC exceptions |
+
+### Key Analysis Performed
+
+- Customer KYC status analysis
+- Customer risk category analysis
+- Missing customer information detection
+- Invalid email address detection
+- Invalid mobile number detection
+- Duplicate email detection
+- Duplicate mobile number detection
+- Duplicate identity document detection
+- Potential duplicate customer identification
+- Missing identity document analysis
+- Expired identity document analysis
+- Pending KYC review
+- Branch-wise KYC verification analysis
+- Customer data completeness scoring
+- Data quality classification
+- KYC exception reporting
+- Remediation status analysis
+- Overdue remediation analysis
+- Management summary reporting
+- Database integrity validation
+
+### Key Performance Indicators
+
+| Metric | Result |
+|---|---:|
+| Total Bank Branches | 4 |
+| Total Customer Records | 12 |
+| Verified KYC Records | 6 |
+| Pending KYC Records | 4 |
+| Expired KYC Records | 2 |
+| High-Risk Customer Records | 3 |
+| KYC Verification Rate | 50% |
+| Missing Identity Documents | 1 |
+| Expired Identity Documents | 2 |
+| Potential Duplicate Document Groups | 1 |
+| Total Remediation Cases | 6 |
+| Overdue Remediation Cases | 6 |
+| Total Data Quality Exceptions | 17 |
+| Customer Records with Exceptions | 10 |
+
+### Key Business Insights
+
+- Only 50% of customer records have verified KYC status.
+- Four customer records require pending KYC verification.
+- Two customer records have expired KYC status.
+- Three customer records are classified under the synthetic high-risk category.
+- Seventeen data quality exceptions were identified across ten customer records.
+- Missing and invalid customer information requires remediation.
+- Duplicate identity documents require further investigation before records are merged.
+- All six remediation cases are overdue as of the reporting date.
+- Data completeness does not necessarily indicate data accuracy.
+- A customer record can generate multiple data quality exceptions.
+- KYC verification rates are calculated at the record level before duplicate resolution.
+
+### SQL Concepts Demonstrated
+
+- CREATE TABLE
+- PRIMARY KEY
+- FOREIGN KEY
+- NOT NULL Constraints
+- CHECK Constraints
+- INSERT OR IGNORE
+- INNER JOIN
+- LEFT JOIN
+- GROUP BY
+- ORDER BY
+- HAVING
+- COUNT
+- COUNT DISTINCT
+- SUM
+- ROUND
+- CASE WHEN
+- NULLIF
+- TRIM
+- LOWER
+- UPPER
+- LENGTH
+- REPLACE
+- LIKE
+- GLOB
+- DATE
+- JULIANDAY
+- CAST
+- Common Table Expressions (CTEs)
+- ROW_NUMBER()
+- PARTITION BY
+- Window Functions
+- Subqueries
+- UNION ALL
+- CREATE VIEW
+- CREATE INDEX
+- PRAGMA Foreign Key Validation
+
+### Project File
+
+customer_kyc_data_quality_analysis.sql
+
+### How to Run
+
+Execute the SQL script using SQLite:
+
+```bash
+sqlite3 -bail -header -column customer_kyc_data_quality_analysis.db < customer_kyc_data_quality_analysis.sql
+```
+
+Verify customer KYC status:
+
+```bash
+sqlite3 -header -column customer_kyc_data_quality_analysis.db "SELECT kyc_status, COUNT(customer_id) AS total_customers FROM kyc_customers GROUP BY kyc_status;"
+```
+
+Verify data quality exceptions:
+
+```bash
+sqlite3 -header -column customer_kyc_data_quality_analysis.db "SELECT issue_type, COUNT(customer_id) AS total_exceptions FROM kyc_exceptions GROUP BY issue_type;"
+```
+
+Verify customer records with exceptions:
+
+```bash
+sqlite3 -header -column customer_kyc_data_quality_analysis.db "SELECT COUNT(DISTINCT customer_id) AS records_with_exceptions FROM kyc_exceptions;"
+```
+
+### Business Applications
+
+- Banking and Financial Services
+- Know Your Customer (KYC)
+- Anti-Money Laundering (AML)
+- Customer Due Diligence
+- Financial Crime Compliance
+- Data Quality Management
+- Master Data Management
+- Data Governance
+- Financial Risk Management
+- Banking Operations
+- Compliance Reporting
+- Business Intelligence
+- Financial Data Analytics
+
+### Disclaimer
+
+This project uses synthetic customer data for educational and portfolio demonstration purposes.
+
+The reporting date is 31 March 2026 to ensure reproducible analytical results.
+
+The KYC rules, risk categories, format validation checks, and data completeness scoring methodology are simplified examples and are not intended to replace production banking compliance systems or regulatory requirements.
+
+### Project Status
+
+Version 1.0 - Initial implementation completed.
