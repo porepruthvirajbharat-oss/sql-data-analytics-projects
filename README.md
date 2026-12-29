@@ -1072,3 +1072,159 @@ The transaction thresholds are illustrative and are not official regulatory requ
 ### Project Status
 
 Version 1.0 - Initial implementation completed.
+
+
+
+---
+
+## Project 12: SQL Credit Risk & Loan Default Analysis
+
+### Overview
+
+A SQL-based banking analytics project designed to analyze credit risk exposure, loan delinquency, default indicators, portfolio performance, and expected credit losses using synthetic financial data.
+
+The project demonstrates advanced SQL techniques for credit portfolio monitoring, risk migration analysis, and financial risk reporting.
+
+### Technologies Used
+
+- SQL
+- SQLite
+- Relational Database Design
+- SQL Views
+- Common Table Expressions (CTEs)
+- Window Functions
+- Financial Risk Analytics
+- GitHub Codespaces
+- Git and GitHub
+
+### Database Structure
+
+The project contains three related tables:
+
+- risk_customers
+- risk_loans
+- credit_risk_snapshots
+
+The project also includes a credit_risk_view for consolidated credit risk reporting.
+
+### Features
+
+- Analyzes outstanding loan exposure
+- Calculates total overdue loan amounts
+- Classifies loans into delinquency buckets
+- Analyzes Days Past Due (DPD)
+- Calculates illustrative loan default indicators
+- Calculates Portfolio at Risk (PAR 30)
+- Calculates non-performing loan indicators
+- Analyzes monthly credit risk trends
+- Evaluates loan product risk exposure
+- Identifies credit risk migration
+- Calculates illustrative Expected Credit Loss (ECL)
+- Generates high-delinquency loan reports
+- Performs database integrity validation
+
+### Dataset
+
+- Dataset Type: Synthetic
+- Customers: 8
+- Loans: 8
+- Credit Risk Snapshots: 24
+- Monthly Reporting Periods: 3
+- Analysis Period: January to March 2026
+- Reporting Date: 31 March 2026
+- Currency: INR (illustrative)
+
+### Credit Risk Analysis Results
+
+| Metric | Result |
+|---|---:|
+| Total Loans | 8 |
+| Total Credit Risk Snapshots | 24 |
+| Monthly Reporting Periods | 3 |
+| Total Outstanding Exposure | INR 1,45,20,000 |
+| Total Overdue Amount | INR 1,95,000 |
+| Loans with 30+ DPD | 3 |
+| Loans with 90+ DPD | 2 |
+| 90+ DPD Loan Count Ratio | 25% |
+
+### Credit Risk Concepts Demonstrated
+
+- Days Past Due (DPD)
+- Portfolio at Risk (PAR)
+- Non-Performing Loan Indicators (NPL)
+- Expected Credit Loss (ECL)
+- Exposure at Default (EAD)
+- Probability of Default (PD)
+- Loss Given Default (LGD)
+- Credit Risk Migration
+- Loan Delinquency Analysis
+- Credit Portfolio Monitoring
+
+### How to Run
+
+Execute the SQL script using SQLite:
+
+```bash
+sqlite3 -bail -header -column credit_risk_loan_default_analysis.db < credit_risk_loan_default_analysis.sql
+```
+
+Verify the database records:
+
+```bash
+sqlite3 -header -column credit_risk_loan_default_analysis.db "SELECT COUNT(*) AS total_snapshots, COUNT(DISTINCT loan_id) AS total_loans, COUNT(DISTINCT reporting_date) AS reporting_periods FROM credit_risk_snapshots;"
+```
+
+### SQL Concepts Demonstrated
+
+- PRIMARY KEY
+- FOREIGN KEY
+- UNIQUE Constraints
+- CHECK Constraints
+- INNER JOIN
+- GROUP BY
+- SUM
+- COUNT
+- AVG
+- ROUND
+- CASE
+- NULLIF
+- CREATE VIEW
+- Common Table Expressions
+- LAG()
+- PARTITION BY
+- Window Functions
+- PRAGMA Foreign Key Validation
+
+### Business Applications
+
+- Banking Credit Risk Analytics
+- Loan Portfolio Management
+- Credit Exposure Monitoring
+- Delinquency Reporting
+- Financial Risk Management
+- Loan Default Indicator Analysis
+- Banking Management Reporting
+- Business Intelligence
+
+### Limitations
+
+This project uses synthetic banking data for educational purposes.
+
+Credit risk thresholds, default indicators, and expected credit loss assumptions are illustrative.
+
+The model does not represent official regulatory loan classifications or an IFRS 9-compliant expected credit loss model.
+
+### Future Improvements
+
+- Advanced credit risk modeling
+- Credit risk migration matrices
+- Historical loan default analysis
+- Python-based credit risk analytics
+- Power BI credit risk dashboards
+- Automated monthly risk reporting
+- Portfolio stress testing
+- Expected credit loss scenario analysis
+
+### Project Status
+
+Version 1.0 - Initial implementation completed.
