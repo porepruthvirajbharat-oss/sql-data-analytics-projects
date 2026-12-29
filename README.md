@@ -1228,3 +1228,155 @@ The model does not represent official regulatory loan classifications or an IFRS
 ### Project Status
 
 Version 1.0 - Initial implementation completed.
+
+---
+
+## Project 13: SQL Anti-Money Laundering (AML) Transaction Monitoring
+
+### Project Overview
+
+This project demonstrates a SQL-based Anti-Money Laundering (AML) transaction monitoring system designed to support banking compliance, financial crime risk management, and transaction review activities.
+
+The project uses synthetic banking data to analyze customer profiles, account activities, KYC compliance, domestic and cross-border transactions, and rule-based review alerts.
+
+### Technologies Used
+
+- SQL
+- SQLite
+- Git
+- GitHub
+- GitHub Codespaces
+- Visual Studio Code
+
+### Business Objectives
+
+- Monitor banking transactions.
+- Identify customers requiring KYC reviews.
+- Analyze domestic and cross-border transactions.
+- Identify pending and rejected transactions.
+- Monitor customer transaction patterns.
+- Generate rule-based review alerts.
+- Support AML compliance reporting.
+- Maintain database accuracy and integrity.
+
+### Database Structure
+
+| Database Object | Description |
+|---|---|
+| aml_customers | Customer profiles and KYC information |
+| aml_accounts | Customer banking account information |
+| aml_transactions | Banking transaction records |
+| aml_review_alerts | Rule-based transaction review alerts |
+
+### Key Analysis Performed
+
+- Customer profile analysis
+- KYC compliance analysis
+- Account-level transaction analysis
+- Domestic transaction monitoring
+- Cross-border transaction monitoring
+- Monthly transaction analysis
+- Customer transaction behavior analysis
+- Transaction status monitoring
+- Previous transaction comparison
+- Cumulative transaction analysis
+- AML review alert generation
+- Database integrity validation
+
+### Key Performance Indicators
+
+| Metric | Result |
+|---|---:|
+| Total Customers | 8 |
+| Total Bank Accounts | 8 |
+| Total Transactions | 24 |
+| Completed Transactions | 20 |
+| Pending Transactions | 3 |
+| Rejected Transactions | 1 |
+| Verified KYC Customers | 5 |
+| Pending KYC Customers | 2 |
+| Expired KYC Customers | 1 |
+| KYC Review Alerts | 9 |
+| Transaction Status Review Alerts | 4 |
+| Total Review Alerts | 13 |
+
+### Key Business Insights
+
+- Customers with pending or expired KYC require additional compliance review.
+- Pending and rejected transactions can be identified for operational review.
+- Customer-level transaction analysis supports financial crime monitoring.
+- Monthly transaction analysis supports trend identification.
+- Rule-based alerts help prioritize transactions for further investigation.
+- A single transaction may generate multiple review alerts.
+- Cross-border transactions are not automatically classified as suspicious.
+
+### SQL Concepts Demonstrated
+
+- CREATE TABLE
+- PRIMARY KEY
+- FOREIGN KEY
+- UNIQUE Constraints
+- CHECK Constraints
+- INSERT OR IGNORE
+- INNER JOIN
+- GROUP BY
+- ORDER BY
+- SUM
+- COUNT
+- AVG
+- ROUND
+- CASE
+- CREATE VIEW
+- CREATE INDEX
+- UNION ALL
+- Common Table Expressions (CTEs)
+- LAG()
+- PARTITION BY
+- Window Functions
+- Cumulative Aggregation
+- PRAGMA Foreign Key Validation
+
+### Project File
+
+aml_transaction_monitoring.sql
+
+### How to Run
+
+Execute the SQL script using SQLite:
+
+```bash
+sqlite3 -bail -header -column aml_transaction_monitoring.db < aml_transaction_monitoring.sql
+```
+
+Verify the total transactions:
+
+```bash
+sqlite3 -header -column aml_transaction_monitoring.db "SELECT COUNT(transaction_id) AS total_transactions FROM aml_transactions;"
+```
+
+Verify the AML review alerts:
+
+```bash
+sqlite3 -header -column aml_transaction_monitoring.db "SELECT alert_type, COUNT(transaction_id) AS alert_count FROM aml_review_alerts GROUP BY alert_type;"
+```
+
+### Business Applications
+
+- Banking and Financial Services
+- Anti-Money Laundering
+- Financial Crime Analytics
+- Regulatory Compliance
+- KYC Monitoring
+- Transaction Monitoring
+- Financial Risk Management
+- Banking Operations
+- Compliance Reporting
+- Financial Data Analytics
+
+### Disclaimer
+
+This project uses synthetic data for educational and portfolio demonstration purposes. The generated review alerts are rule-based indicators and do not establish that money laundering or financial crime has occurred.
+
+### Project Status
+
+Version 1.0 - Initial implementation completed.
